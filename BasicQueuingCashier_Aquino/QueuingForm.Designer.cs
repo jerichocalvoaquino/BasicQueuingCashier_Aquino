@@ -33,6 +33,7 @@
             this.justalbl2 = new System.Windows.Forms.Label();
             this.lblQueue = new System.Windows.Forms.Label();
             this.btnCashier = new System.Windows.Forms.Button();
+            this.goback1 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // justalbl1
@@ -45,7 +46,7 @@
             this.justalbl1.Size = new System.Drawing.Size(131, 17);
             this.justalbl1.TabIndex = 0;
             this.justalbl1.Text = "* Click to get number";
-            this.justalbl1.Click += new System.EventHandler(this.justalbl1_Click);
+//            this.justalbl1.Click += new System.EventHandler(this.justalbl1_Click);
             // 
             // justalbl2
             // 
@@ -79,12 +80,25 @@
             this.btnCashier.UseVisualStyleBackColor = true;
             this.btnCashier.Click += new System.EventHandler(this.btnCashier_Click);
             // 
+            // goback1
+            // 
+            this.goback1.BackColor = System.Drawing.Color.SkyBlue;
+            this.goback1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.goback1.Location = new System.Drawing.Point(41, 247);
+            this.goback1.Name = "goback1";
+            this.goback1.Size = new System.Drawing.Size(141, 28);
+            this.goback1.TabIndex = 5;
+            this.goback1.Text = "Window";
+            this.goback1.UseVisualStyleBackColor = false;
+            this.goback1.Click += new System.EventHandler(this.goback1_Click);
+            // 
             // QueuingForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.ClientSize = new System.Drawing.Size(474, 275);
+            this.Controls.Add(this.goback1);
             this.Controls.Add(this.btnCashier);
             this.Controls.Add(this.lblQueue);
             this.Controls.Add(this.justalbl2);
@@ -102,6 +116,7 @@
         private System.Windows.Forms.Label justalbl2;
         private System.Windows.Forms.Label lblQueue;
         private System.Windows.Forms.Button btnCashier;
+        private System.Windows.Forms.Button goback1;
     }
 }
 

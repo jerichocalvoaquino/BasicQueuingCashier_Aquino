@@ -17,18 +17,21 @@ namespace BasicQueuingCashier_Aquino
         {
             InitializeComponent();
              cashier = new CashierClass();
+            
         }
-
-        private void justalbl1_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void btnCashier_Click(object sender, EventArgs e)
         {
             lblQueue.Text = cashier.CashierGeneratedNumber("P - ");
             CashierClass.getNumberInQueue = lblQueue.Text;
             CashierClass.CashierQueue.Enqueue(CashierClass.getNumberInQueue);
         }
+
+        private void goback1_Click(object sender, EventArgs e)
+        {
+            CashierWindowQueueForm form2 = new CashierWindowQueueForm();
+            form2.Show();
+            
+       
+    }
     }
 }
